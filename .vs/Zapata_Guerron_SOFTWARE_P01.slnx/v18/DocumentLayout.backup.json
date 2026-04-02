@@ -1,0 +1,41 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\FISEI-LB6\\source\\repos\\Zapata_Guerron_SOFTWARE_P01\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{15CA2FB8-B3AE-401F-B85D-6D57108DB298}|Zapata_Guerron_SOFTWARE_P01\\Zapata_Guerron_SOFTWARE_P01.csproj|c:\\users\\fisei-lb6\\source\\repos\\zapata_guerron_software_p01\\zapata_guerron_software_p01\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{15CA2FB8-B3AE-401F-B85D-6D57108DB298}|Zapata_Guerron_SOFTWARE_P01\\Zapata_Guerron_SOFTWARE_P01.csproj|solutionrelative:zapata_guerron_software_p01\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\FISEI-LB6\\source\\repos\\Zapata_Guerron_SOFTWARE_P01\\Zapata_Guerron_SOFTWARE_P01\\Program.cs",
+              "RelativeDocumentMoniker": "Zapata_Guerron_SOFTWARE_P01\\Program.cs",
+              "ToolTip": "C:\\Users\\FISEI-LB6\\source\\repos\\Zapata_Guerron_SOFTWARE_P01\\Zapata_Guerron_SOFTWARE_P01\\Program.cs",
+              "RelativeToolTip": "Zapata_Guerron_SOFTWARE_P01\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T13:35:46.589Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
