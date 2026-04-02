@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Zapata_Guerron_SOFTWARE_P01")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+c0378651c9a0400d0bc2e07161d2108f28547f92")]
 [assembly: System.Reflection.AssemblyProductAttribute("Zapata_Guerron_SOFTWARE_P01")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Zapata_Guerron_SOFTWARE_P01")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
