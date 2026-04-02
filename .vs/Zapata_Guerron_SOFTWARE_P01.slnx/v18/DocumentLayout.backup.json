@@ -7,6 +7,14 @@
       "RelativeMoniker": "D:0:0:{F06AD95E-EFA4-7258-015A-67A651933550}|Zapata_Guerron_SOFTWARE_P01\\Zapata_Guerron_SOFTWARE_P01.csproj|solutionrelative:zapata_guerron_software_p01\\appointment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
+      "AbsoluteMoniker": "D:0:0:{F06AD95E-EFA4-7258-015A-67A651933550}|Zapata_Guerron_SOFTWARE_P01\\Zapata_Guerron_SOFTWARE_P01.csproj|c:\\users\\fisei-lb6\\source\\repos\\zapata_guerron_software_p01\\zapata_guerron_software_p01\\dentistid.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F06AD95E-EFA4-7258-015A-67A651933550}|Zapata_Guerron_SOFTWARE_P01\\Zapata_Guerron_SOFTWARE_P01.csproj|solutionrelative:zapata_guerron_software_p01\\dentistid.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F06AD95E-EFA4-7258-015A-67A651933550}|Zapata_Guerron_SOFTWARE_P01\\Zapata_Guerron_SOFTWARE_P01.csproj|c:\\users\\fisei-lb6\\source\\repos\\zapata_guerron_software_p01\\zapata_guerron_software_p01\\patientid.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F06AD95E-EFA4-7258-015A-67A651933550}|Zapata_Guerron_SOFTWARE_P01\\Zapata_Guerron_SOFTWARE_P01.csproj|solutionrelative:zapata_guerron_software_p01\\patientid.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{F06AD95E-EFA4-7258-015A-67A651933550}|Zapata_Guerron_SOFTWARE_P01\\Zapata_Guerron_SOFTWARE_P01.csproj|c:\\users\\fisei-lb6\\source\\repos\\zapata_guerron_software_p01\\zapata_guerron_software_p01\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{F06AD95E-EFA4-7258-015A-67A651933550}|Zapata_Guerron_SOFTWARE_P01\\Zapata_Guerron_SOFTWARE_P01.csproj|solutionrelative:zapata_guerron_software_p01\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
@@ -18,8 +26,34 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 2,
           "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "DentistId.cs",
+              "DocumentMoniker": "C:\\Users\\FISEI-LB6\\source\\repos\\Zapata_Guerron_SOFTWARE_P01\\Zapata_Guerron_SOFTWARE_P01\\DentistId.cs",
+              "RelativeDocumentMoniker": "Zapata_Guerron_SOFTWARE_P01\\DentistId.cs",
+              "ToolTip": "C:\\Users\\FISEI-LB6\\source\\repos\\Zapata_Guerron_SOFTWARE_P01\\Zapata_Guerron_SOFTWARE_P01\\DentistId.cs",
+              "RelativeToolTip": "Zapata_Guerron_SOFTWARE_P01\\DentistId.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T13:58:31.948Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "PatientId.cs",
+              "DocumentMoniker": "C:\\Users\\FISEI-LB6\\source\\repos\\Zapata_Guerron_SOFTWARE_P01\\Zapata_Guerron_SOFTWARE_P01\\PatientId.cs",
+              "RelativeDocumentMoniker": "Zapata_Guerron_SOFTWARE_P01\\PatientId.cs",
+              "ToolTip": "C:\\Users\\FISEI-LB6\\source\\repos\\Zapata_Guerron_SOFTWARE_P01\\Zapata_Guerron_SOFTWARE_P01\\PatientId.cs",
+              "RelativeToolTip": "Zapata_Guerron_SOFTWARE_P01\\PatientId.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T13:50:35.087Z",
+              "EditorCaption": ""
+            },
             {
               "$type": "Document",
               "DocumentIndex": 0,
@@ -28,14 +62,14 @@
               "RelativeDocumentMoniker": "Zapata_Guerron_SOFTWARE_P01\\Appointment.cs",
               "ToolTip": "C:\\Users\\FISEI-LB6\\source\\repos\\Zapata_Guerron_SOFTWARE_P01\\Zapata_Guerron_SOFTWARE_P01\\Appointment.cs",
               "RelativeToolTip": "Zapata_Guerron_SOFTWARE_P01\\Appointment.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAgwBsAAABDAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-04-02T13:39:54.458Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 3,
               "Title": "Program.cs",
               "DocumentMoniker": "C:\\Users\\FISEI-LB6\\source\\repos\\Zapata_Guerron_SOFTWARE_P01\\Zapata_Guerron_SOFTWARE_P01\\Program.cs",
               "RelativeDocumentMoniker": "Zapata_Guerron_SOFTWARE_P01\\Program.cs",
@@ -43,8 +77,7 @@
               "RelativeToolTip": "Zapata_Guerron_SOFTWARE_P01\\Program.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-02T13:35:46.589Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-04-02T13:35:46.589Z"
             }
           ]
         }

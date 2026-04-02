@@ -1,8 +1,4 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Text;
-
-namespace Zapata_Guerron_SOFTWARE_P01
+﻿namespace Zapata_Guerron_SOFTWARE_P01
 {
     public class Appointment
     {
@@ -25,17 +21,28 @@ namespace Zapata_Guerron_SOFTWARE_P01
             }
             if (dentistId is null)
             {
-                throw new BusinessRuleException("El id del dentista es requerido");
-
+                throw new BusinessRuleException("El id del dentista es requerido")
             }
+            Status=AppointmentStatus.Schedule;
+            PatientId=patientId;
+            DentistId=dentistId;
+            Id = Guid.CreateVersion7;
         }
-        {
-            
-        }
-        public void Cancel (AppointmentStatus) {
+        
+        public void Cancel () {
             if(Appointment.Status != AppoinmentStatus.Completed) {
                 throw new BusinessRuleException("No se puede modificar el estado de una cita que no esta agendada");
             }
+            Status = AppointmentStatus.Canceled;
+
+        }
+        public void Complete()
+        {
+            if (Appointment.Status != AppoinmentStatus.Completed)
+            {
+                throw new BusinessRuleException("No se puede modificar el estado de una cita que no esta agendada");
+            }
+            Status = AppointmentStatus.Complete;
         }
     }
 }
